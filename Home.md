@@ -3,4 +3,5 @@
 
 # alphabetical index:
 
-[basic character addon](https://github.com/UPBGE/blender-addons/wiki/basic-character-addons)
+[Basic Character addon](https://github.com/UPBGE/blender-addons/wiki/basic-character-addon)
+[Bake Parallax addon](https://github.com/UPBGE/blender-addons/wiki/bake-parallax-addon)
