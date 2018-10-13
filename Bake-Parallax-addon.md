@@ -1,4 +1,3 @@
-## Description:
 Parallax or relief texture enable pop-up effect on texture
 
 ![](https://4.bp.blogspot.com/-AgkN3CusRr0/W1R4Yjj4vMI/AAAAAAAAAeo/-Zrzp3Usi8ssgQxWwHzwXMTGehRrYu0mACLcBGAs/s1600/Parallax05.png)
