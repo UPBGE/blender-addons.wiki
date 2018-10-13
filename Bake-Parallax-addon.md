@@ -1,5 +1,8 @@
 ## Description:
-Bake Parallax ready images
+![](https://4.bp.blogspot.com/-AgkN3CusRr0/W1R4Yjj4vMI/AAAAAAAAAeo/-Zrzp3Usi8ssgQxWwHzwXMTGehRrYu0mACLcBGAs/s1600/Parallax05.png)
+
+## Tutorial from MZIskandar (Bake Parallax creator)
+[http://digitalspine.blogspot.com/2018/07/blender-upbge-addon-bake-parallax.html](http://digitalspine.blogspot.com/2018/07/blender-upbge-addon-bake-parallax.html)
 
 ## Here is it:
 In Render panel
