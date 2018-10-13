@@ -1,5 +1,5 @@
 ## Description:
-Quickly add FPS or fly camera view
+It adds FPS or fly camera view quickly.
 
 ## Here is it:
 In tools self of 3d view
@@ -14,5 +14,6 @@ And finally generate it.
 
 The camera or character will appear at cursor.    
 
-
+## Script filename
+game_engine_add_basic_character.py
 
